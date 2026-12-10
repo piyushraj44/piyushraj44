@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Piyush 👋
 
-<!--
-**piyushraj44/piyushraj44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Piyush 👋
+I come to software from the sciences, and I like problems where code meets messy, real-world data. I care about results that hold up.
 
-Here are some ideas to get you started:
+I'm especially drawn to:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+time-series forecasting and anomaly detection that combine domain knowledge with learned models
+science-informed machine learning and optimization under real-world constraints
+LLM applications and backends that need structure, guardrails, and reproducibility
+🌱 Currently learning in public, one open-source pull request at a time.
+
+Ask why, test it, then trust it.
+
+Tools I use: Python · PyTorch · scikit-learn · XGBoost · NumPy · Pandas · FastAPI · Docker · MLflow · AWS · React · C/C++ · Fortran
