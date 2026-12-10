@@ -1,6 +1,5 @@
 ## Hi, I'm Piyush 👋
 
-Hi, I'm Piyush 👋
 I come to software from the sciences, and I like problems where code meets messy, real-world data. I care about results that hold up.
 
 I'm especially drawn to:
